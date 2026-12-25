@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pandhare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <header>
+    <h1 id="title"></h1>
+    <p id="sub"></p>
+    <nav class="pills" id="pills">
+      <a class="pill" data-r="home" href="#/home">Home</a>
+      <a class="pill" data-r="services" href="#/services">Services</a>
+      <a class="pill" data-r="products" href="#/products">Products</a>
+      <a class="pill" data-r="staff" href="#/staff">Staff</a>
+    </nav>
+    <div class="pills b2">
+      <a class="pill" href="#/home">← Back to website</a>
+      <button class="pill" id="logout" hidden>Log out</button>
+    </div>
+  </header>
+  <main id="app"></main>
+  <nav id="tabs" hidden>
+    <a data-r="jobs" href="#/staff">Jobs</a>
+    <a data-r="sproducts" href="#/staff/products">Products</a>
+    <a data-r="bills" href="#/staff/bills">Bills</a>
+  </nav>
+  <dialog id="dlg"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
